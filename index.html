@@ -14,16 +14,16 @@
   <nav>
     <span class="logo-text" id="logo">SHREYASH BHAGAT</span>
     <ul class="nav-sections">
-      <li><a href="#" id="nav-h" class="active" onclick="loadText('home');return false">Home</a></li>
-      <li><a href="#" id="nav-a"                onclick="loadText('about');return false">About</a></li>
-      <li><a href="#" id="nav-s"                onclick="loadText('skills');return false">Skills</a></li>
-      <li><a href="#" id="nav-i"                onclick="loadText('info');return false">Info</a></li>
-      <li><a href="https://soon-alpha-six.vercel.app" target="_blank" id="nav-o">Others</a></li>
+      <li><a href="#home"   id="nav-h" data-section="home" class="active">Home</a></li>
+      <li><a href="#about"  id="nav-a" data-section="about">About</a></li>
+      <li><a href="#skills" id="nav-s" data-section="skills">Skills</a></li>
+      <li><a href="#info"   id="nav-i" data-section="info">Info</a></li>
+      <li><a href="https://soon-alpha-six.vercel.app" target="_blank" rel="noopener noreferrer" id="nav-o">Others ↗</a></li>
     </ul>
   </nav>
 
   <div id="mode-label">SNAKE MODE</div>
-  <button id="panel-toggle" onclick="togglePanel()">⚙ Controls</button>
+  <button type="button" id="panel-toggle" onclick="togglePanel()">⚙ Controls</button>
 
   <div id="panel">
     <div class="panel-title" id="panel-title">
@@ -34,14 +34,14 @@
     <div class="ctrl-group">
       <span class="ctrl-label">Mode</span>
       <div class="ctrl-row" style="flex-wrap:wrap;gap:5px;">
-        <button class="ctrl-btn active" id="btn-snake"    onclick="setMode('snake')">🐍</button>
-        <button class="ctrl-btn"        id="btn-earth"    onclick="setMode('earth')">🔶</button>
-        <button class="ctrl-btn"        id="btn-electro"  onclick="setMode('electro')">⚡</button>
-        <button class="ctrl-btn"        id="btn-pingpong" onclick="setMode('pingpong')">🏓</button>
-        <button class="ctrl-btn"        id="btn-simple"   onclick="setMode('simple')">⬜</button>
-        <button class="ctrl-btn"        id="btn-fire"     onclick="setMode('fire')">🔥</button>
-        <button class="ctrl-btn"        id="btn-suction"  onclick="setMode('suction')">🟣</button>
-        <button class="ctrl-btn"        id="btn-freeze"   onclick="setMode('freeze')">❄️</button>
+        <button type="button" class="ctrl-btn active" id="btn-snake"    title="Snake"     onclick="setMode('snake')">🐍</button>
+        <button type="button" class="ctrl-btn"        id="btn-earth"    title="Earth"     onclick="setMode('earth')">🌍</button>
+        <button type="button" class="ctrl-btn"        id="btn-electro"  title="Electro"   onclick="setMode('electro')">⚡</button>
+        <button type="button" class="ctrl-btn"        id="btn-pingpong" title="Ping Pong" onclick="setMode('pingpong')">🏓</button>
+        <button type="button" class="ctrl-btn"        id="btn-simple"   title="Simple"    onclick="setMode('simple')">⬜</button>
+        <button type="button" class="ctrl-btn"        id="btn-fire"     title="Fire"      onclick="setMode('fire')">🔥</button>
+        <button type="button" class="ctrl-btn"        id="btn-suction"  title="Suction"   onclick="setMode('suction')">🟣</button>
+        <button type="button" class="ctrl-btn"        id="btn-freeze"   title="Freeze"    onclick="setMode('freeze')">❄️</button>
       </div>
     </div>
 
@@ -63,10 +63,10 @@
 
     <div class="ctrl-group">
       <div class="ctrl-row">
-        <button class="ctrl-btn" onclick="resetAll()" style="flex:1">↺ Reset</button>
+        <button type="button" class="ctrl-btn" onclick="resetAll()" style="flex:1">↺ Reset</button>
       </div>
     </div>
-    
+
     <div class="ctrl-group" id="pp-score-group" style="display:none">
       <span class="ctrl-label">Score</span>
       <div style="display:flex;justify-content:space-between;font-size:11px;margin-top:4px;">
@@ -77,14 +77,14 @@
   </div>
 
   <div id="bottom">
-    <button class="mode-btn active" id="mb-snake"    onclick="setMode('snake')">    <span class="mode-dot"></span>🐍 Snake</button>
-    <button class="mode-btn"        id="mb-earth"    onclick="setMode('earth')">    <span class="mode-dot"></span>🔶 antigravity</button>
-    <button class="mode-btn"        id="mb-electro"  onclick="setMode('electro')">  <span class="mode-dot"></span>⚡ Electro</button>
-    <button class="mode-btn"        id="mb-pingpong" onclick="setMode('pingpong')"> <span class="mode-dot"></span>🏓 Ping Pong</button>
-    <button class="mode-btn"        id="mb-simple"   onclick="setMode('simple')">   <span class="mode-dot"></span>⬜ Simple</button>
-    <button class="mode-btn"        id="mb-fire"     onclick="setMode('fire')">     <span class="mode-dot"></span>🔥 Fire</button>
-    <button class="mode-btn"        id="mb-suction"  onclick="setMode('suction')">  <span class="mode-dot"></span>🟣 Suction</button>
-    <button class="mode-btn"        id="mb-freeze"   onclick="setMode('freeze')">   <span class="mode-dot"></span>❄️ Freeze</button>
+    <button type="button" class="mode-btn active" id="mb-snake"    onclick="setMode('snake')">    <span class="mode-dot"></span>🐍 Snake</button>
+    <button type="button" class="mode-btn"        id="mb-earth"    onclick="setMode('earth')">    <span class="mode-dot"></span>🌍 Earth</button>
+    <button type="button" class="mode-btn"        id="mb-electro"  onclick="setMode('electro')">  <span class="mode-dot"></span>⚡ Electro</button>
+    <button type="button" class="mode-btn"        id="mb-pingpong" onclick="setMode('pingpong')"> <span class="mode-dot"></span>🏓 Ping Pong</button>
+    <button type="button" class="mode-btn"        id="mb-simple"   onclick="setMode('simple')">   <span class="mode-dot"></span>⬜ Simple</button>
+    <button type="button" class="mode-btn"        id="mb-fire"     onclick="setMode('fire')">     <span class="mode-dot"></span>🔥 Fire</button>
+    <button type="button" class="mode-btn"        id="mb-suction"  onclick="setMode('suction')">  <span class="mode-dot"></span>🟣 Suction</button>
+    <button type="button" class="mode-btn"        id="mb-freeze"   onclick="setMode('freeze')">   <span class="mode-dot"></span>❄️ Freeze</button>
   </div>
 
   <script src="script.js"></script>
